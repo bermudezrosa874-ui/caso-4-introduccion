@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Construyendo mi futuro profesional">
+  <rect width="1200" height="630" rx="28" fill="#FBE8EF"/>
+  <path d="M338 430V234a262 262 0 0 1 524 0v196" fill="#B9E5D5" stroke="#599C85" stroke-width="4"/>
+  <path d="M420 336q94-24 180 30 86-54 180-30v94q-94-18-180 38-86-56-180-38z" fill="#fff" stroke="#286B59" stroke-width="5"/>
+  <path d="M600 366v102" stroke="#B86D88" stroke-width="4"/>
+  <path d="M576 247c-46-54-112-4-75 50 20 28 62 52 99 72 37-20 79-44 99-72 37-54-29-104-75-50l-24 24z" fill="#E9A5BD" stroke="#934564" stroke-width="4"/>
+  <text x="600" y="535" text-anchor="middle" font-family="Georgia,serif" font-size="48" font-weight="700" fill="#286B59">Construyendo mi futuro profesional</text>
+</svg>
